@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="FornixCode" width="128" />
+</p>
+
 # FornixCode
 
 Telegram: https://t.me/fornixdapt
